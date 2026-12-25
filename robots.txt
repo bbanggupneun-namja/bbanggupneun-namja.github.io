@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bbanggupneun-namja.github.io/sitemap.xml
